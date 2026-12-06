@@ -1,0 +1,23 @@
+{
+  "categories": [
+    { "id": 1, "name": "Technology" },
+    { "id": 2, "name": "Startups" },
+    { "id": 3, "name": "Sports" },
+    { "id": 4, "name": "Entertainment" },
+    { "id": 5, "name": "Gaming" },
+    { "id": 6, "name": "Career" }
+  ],
+  "news": [
+    {
+      "id": 101,
+      "title": "Example headline about technology",
+      "description": "Short description of the story.",
+      "summary": null,
+      "sourceName": "Example News",
+      "articleUrl": "https://example.com/story-1",
+      "imageUrl": "https://picsum.photos/seed/11/800/500",
+      "categoryId": 1,
+      "publishedAt": "2026-12-06T09:00:00"
+    }
+  ]
+}

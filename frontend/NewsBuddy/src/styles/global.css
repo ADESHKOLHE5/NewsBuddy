@@ -1,0 +1,15 @@
+:root {
+  --accent: #e63b2e;        /* your red, slightly different from Flipboard */
+  --ink: #111;
+  --muted: #666;
+  --bg: #f6f5f3;
+  --card: #fff;
+  --radius: 10px;
+  --font-head: Georgia, "Times New Roman", serif;   /* magazine feel */
+  --font-body: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; margin: 0; }
+body { font-family: var(--font-body); background: var(--bg); color: var(--ink); }
+a { color: inherit; text-decoration: none; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+h1, h2, h3 { font-family: var(--font-head); }
